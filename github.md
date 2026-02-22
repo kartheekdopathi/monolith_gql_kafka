@@ -26,6 +26,20 @@ Suggested entries:
 - `dist/`
 - `.DS_Store`
 
+## 3a) If you already committed `node_modules`
+You should remove it from Git history (at least from the current commit) and keep it ignored:
+
+```powershell
+cd C:\xampp\htdocs\graphql_kafka\monolith-app
+git rm -r --cached node_modules
+git rm -r --cached backend\node_modules
+git rm -r --cached frontend\node_modules
+git add .gitignore
+git commit -m "Remove node_modules from repo and add .gitignore"
+```
+
+Optional (advanced): If you want to remove it from *all* history, I can provide the rewrite steps.
+
 ## 4) Commit your code
 
 ```powershell
